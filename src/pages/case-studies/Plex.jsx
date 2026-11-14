@@ -1,4 +1,5 @@
-import React, { useRef } from 'react';
+import React, { useRef, useEffect } from 'react';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { motion, useScroll, useTransform } from 'motion/react';
 import PlexProblemSection from './plex-components/PlexProblemSection';
 import PlexProjectContext from './plex-components/PlexProjectContext';
@@ -27,6 +28,15 @@ export default function Plex() {
 
   const bgScale = useTransform(scrollYProgress, [0, 1], [1, 1.05]);
 
+  useEffect(() => {
+    let isMounted = true;
+    document.fonts.ready.then(() => {
+      requestAnimationFrame(() => {
+        if (isMounted) ScrollTrigger.refresh(true);
+      });
+    });
+    return () => { isMounted = false; };
+  }, []);
 
   return (
     <div className="plex-case-study">
