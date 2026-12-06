@@ -4,6 +4,7 @@ import Lenis from 'lenis';
 import { useTheme } from './hooks/useTheme';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { Analytics } from '@vercel/analytics/react';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -95,6 +96,7 @@ function App() {
           <Route path="/case-studies/youtube" element={<YouTube />} />
         </Route>
       </Routes>
+      <Analytics />
     </Router>
   );
 }
