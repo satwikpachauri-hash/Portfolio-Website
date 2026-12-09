@@ -1,5 +1,5 @@
 import React, { useEffect, lazy } from 'react';
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import Lenis from 'lenis';
 import { useTheme } from './hooks/useTheme';
 import gsap from 'gsap';
@@ -50,6 +50,10 @@ function AppRoutes() {
           <Route path="/projects/plex" element={<Plex />} />
           <Route path="/projects/cubicon" element={<Cubicon />} />
           <Route path="/projects/youtube-watchlater" element={<YouTube />} />
+          <Route path="/case-studies/plex" element={<Navigate to="/projects/plex" replace />} />
+          <Route path="/case-studies/cubicon" element={<Navigate to="/projects/cubicon" replace />} />
+          <Route path="/case-studies/youtube-watchlater" element={<Navigate to="/projects/youtube-watchlater" replace />} />
+          <Route path="/projects/youtube" element={<Navigate to="/projects/youtube-watchlater" replace />} />
           <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>

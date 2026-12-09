@@ -17,6 +17,11 @@
       "source": "/case-studies/youtube-watchlater",
       "destination": "/projects/youtube-watchlater",
       "permanent": true
+    },
+    {
+      "source": "/projects/youtube",
+      "destination": "/projects/youtube-watchlater",
+      "permanent": true
     }
   ]
 }
