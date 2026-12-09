@@ -224,16 +224,19 @@ export default function DynamicIsland() {
   let scaleY = 1;
   let borderRadius = 24;
   let transitionDuration = 0.3;
+  let transitionEase = [0.25, 1, 0.5, 1]; // fluid ease-out, no bounce
 
   if (navState === STATE.SHRINK_TO_CIRCLE) {
     currentWidth = circleSize;
     currentHeight = circleSize;
     transitionDuration = 0.3;
+    transitionEase = [0.36, 0.04, 0.72, 0.94];
   } else if (navState === STATE.CLOSE_RISE) {
     currentWidth = circleSize;
     currentHeight = circleSize;
     currentY = 0;
     transitionDuration = 0.15;
+    transitionEase = [0.28, 0.12, 0.72, 0.92];
   } else if (navState === STATE.IMPACT) {
     currentWidth = circleSize;
     currentHeight = circleSize;
@@ -241,24 +244,28 @@ export default function DynamicIsland() {
     scaleX = 1.05;
     scaleY = 0.95;
     transitionDuration = 0.15;
+    transitionEase = [0.28, 0.12, 0.72, 0.92];
   } else if (navState === STATE.DROPLET) {
     currentWidth = circleSize;
     currentHeight = circleSize * 1.4;
     currentY = fallDistance - 4;
     borderRadius = '50% 50% 45% 45% / 60% 60% 40% 40%';
     transitionDuration = 0.2;
+    transitionEase = [0.28, 0.12, 0.72, 0.92];
   } else if (navState === STATE.CLOSE_CIRCLE) {
     currentWidth = circleSize;
     currentHeight = circleSize;
     currentY = fallDistance;
     borderRadius = 24;
     transitionDuration = 0.2;
+    transitionEase = [0.28, 0.12, 0.72, 0.92];
   } else if (navState === STATE.CLOSE_DROPLET) {
     currentWidth = circleSize;
     currentHeight = circleSize * 1.4;
     currentY = fallDistance - 4;
     borderRadius = '50% 50% 45% 45% / 60% 60% 40% 40%';
     transitionDuration = 0.4; // smooth closing
+    transitionEase = [0.36, 0.04, 0.72, 0.94];
   } else if (navState === STATE.OPEN) {
     currentWidth = menuWidth;
     currentHeight = 'auto'; // framer-motion will correctly interpolate this if no mode="wait"
@@ -285,7 +292,7 @@ export default function DynamicIsland() {
         }}
         transition={{
           type: "tween",
-          ease: [0.25, 1, 0.5, 1], // fluid ease-out, no bounce
+          ease: transitionEase,
           duration: transitionDuration
         }}
         onClick={() => {

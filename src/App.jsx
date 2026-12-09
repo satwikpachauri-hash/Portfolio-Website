@@ -8,7 +8,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 gsap.registerPlugin(ScrollTrigger);
 
 // Pages (Lazy loaded)
-const Home = lazy(() => import('./pages/Home'));
+import Home from './pages/Home';
 const About = lazy(() => import('./pages/About'));
 const Projects = lazy(() => import('./pages/Projects'));
 const Experience = lazy(() => import('./pages/Experience'));
@@ -27,7 +27,6 @@ import HomeButton from './components/navigation/HomeButton/HomeButton';
 import ScrollManager from './components/navigation/ScrollManager';
 import { usePageMeta } from './hooks/usePageMeta';
 import PageTransition from './components/navigation/PageTransition';
-import Footer from './components/footer/Footer';
 
 function AppRoutes() {
   usePageMeta();
@@ -57,7 +56,6 @@ function AppRoutes() {
           <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>
-      <Footer />
     </>
   );
 }

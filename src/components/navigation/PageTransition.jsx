@@ -1,6 +1,18 @@
 import React, { Suspense } from 'react';
 import { Outlet, useLocation } from 'react-router-dom';
+import Footer from '../footer/Footer';
 import './PageTransition.css';
+
+const ROUTE_SUSPENSE_FALLBACK = (
+  <div
+    style={{
+      minHeight: '100vh',
+      width: '100%',
+      backgroundColor: 'var(--bg)',
+    }}
+    aria-hidden="true"
+  />
+);
 
 export default function PageTransition() {
   const location = useLocation();
@@ -9,9 +21,10 @@ export default function PageTransition() {
   const normalizedPath = location.pathname.replace(/\/+$/, '') || '/';
 
   return (
-    <Suspense fallback={null}>
+    <Suspense fallback={ROUTE_SUSPENSE_FALLBACK}>
       <div key={normalizedPath} className="page-transition-wrapper">
         <Outlet />
+        <Footer />
       </div>
     </Suspense>
   );
