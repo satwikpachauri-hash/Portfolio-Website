@@ -18,14 +18,45 @@ const Explorations = lazy(() => import('./pages/Explorations'));
 const Plex = lazy(() => import('./pages/case-studies/Plex'));
 const Cubicon = lazy(() => import('./pages/case-studies/cubicon/Cubicon'));
 const YouTube = lazy(() => import('./pages/case-studies/youtube/YouTube'));
+const NotFound = lazy(() => import('./pages/NotFound'));
 
 // Components
 import DynamicIsland from './components/navigation/DynamicIsland/DynamicIsland';
 import ThemeSwitcher from './components/navigation/ThemeSwitcher/ThemeSwitcher';
 import HomeButton from './components/navigation/HomeButton/HomeButton';
 import ScrollManager from './components/navigation/ScrollManager';
-import PageTitleManager from './components/navigation/PageTitleManager';
+import { usePageMeta } from './hooks/usePageMeta';
 import PageTransition from './components/navigation/PageTransition';
+import Footer from './components/footer/Footer';
+
+function AppRoutes() {
+  usePageMeta();
+
+  return (
+    <>
+      <ScrollManager />
+      <HomeButton />
+      <DynamicIsland />
+      <ThemeSwitcher />
+      <Routes>
+        <Route element={<PageTransition />}>
+          <Route path="/" element={<Home />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/projects" element={<Projects />} />
+          <Route path="/explorations" element={<Explorations />} />
+          <Route path="/experience" element={<Experience />} />
+          <Route path="/education" element={<Education />} />
+          <Route path="/contact" element={<Contact />} />
+          <Route path="/projects/plex" element={<Plex />} />
+          <Route path="/projects/cubicon" element={<Cubicon />} />
+          <Route path="/projects/youtube-watchlater" element={<YouTube />} />
+          <Route path="*" element={<NotFound />} />
+        </Route>
+      </Routes>
+      <Footer />
+    </>
+  );
+}
 
 function App() {
   useTheme(); // Initialize theme
@@ -70,26 +101,7 @@ function App() {
 
   return (
     <Router>
-      <PageTitleManager />
-      <ScrollManager />
-      <HomeButton />
-      <DynamicIsland />
-      <ThemeSwitcher />
-      <Routes>
-        <Route element={<PageTransition />}>
-          <Route path="/" element={<Home />} />
-          <Route path="/about" element={<About />} />
-          <Route path="/projects" element={<Projects />} />
-          <Route path="/explorations" element={<Explorations />} />
-          <Route path="/experience" element={<Experience />} />
-          <Route path="/education" element={<Education />} />
-          <Route path="/contact" element={<Contact />} />
-          <Route path="/projects/plex" element={<Plex />} />
-          <Route path="/projects/cubicon" element={<Cubicon />} />
-          <Route path="/projects/youtube-watchlater" element={<YouTube />} />
-          <Route path="/case-studies/youtube-watchlater" element={<YouTube />} />
-        </Route>
-      </Routes>
+      <AppRoutes />
     </Router>
   );
 }

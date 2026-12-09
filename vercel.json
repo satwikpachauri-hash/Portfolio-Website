@@ -1,9 +1,22 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "rewrites": [
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
     {
-      "source": "/(.*)",
-      "destination": "/index.html"
+      "source": "/case-studies/plex",
+      "destination": "/projects/plex",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies/cubicon",
+      "destination": "/projects/cubicon",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies/youtube-watchlater",
+      "destination": "/projects/youtube-watchlater",
+      "permanent": true
     }
   ]
 }
