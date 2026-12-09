@@ -105,7 +105,7 @@ export default function Hero() {
       <div id="home" className="hero-container hero-simple">
         <div className="hero-content-safe-zone">
           <h1 className="hero-title">Satwik Pachauri</h1>
-          <h2 className="hero-subtitle">INTERACTION / PRODUCT / UI/UX DESIGN</h2>
+          <h2 className="hero-subtitle">INTERACTION / PRODUCT / UI/UX</h2>
           <p className="hero-body">I design the part where things start to make sense.</p>
         </div>
         <div className="hero-simple-portrait">
@@ -143,7 +143,7 @@ export default function Hero() {
       >
         <div className="hero-content-safe-zone" ref={textRef}>
           <h1 className="hero-title">Satwik Pachauri</h1>
-          <h2 className="hero-subtitle">INTERACTION / PRODUCT / UI/UX DESIGN</h2>
+          <h2 className="hero-subtitle">INTERACTION / PRODUCT / UI/UX</h2>
           <p className="hero-body">I design the part where things start to make sense.</p>
         </div>
       </motion.div>
