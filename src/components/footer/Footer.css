@@ -156,3 +156,44 @@
 .case-study-footer-profile-link:hover {
   color: #173E49;
 }
+
+/* Dark Mode Footer Overrides */
+[data-theme="dark"] .footer-name {
+  color: var(--text-primary);
+}
+
+[data-theme="dark"] .footer-role {
+  color: var(--text-secondary);
+}
+
+[data-theme="dark"] .footer-profile-link {
+  color: rgba(240, 240, 236, 0.7);
+}
+
+[data-theme="dark"] .footer-profile-link:hover {
+  color: var(--text-primary);
+}
+
+[data-theme="dark"] .footer-middot {
+  color: rgba(240, 240, 236, 0.45);
+}
+
+[data-theme="dark"] .footer-divider {
+  background-color: var(--border);
+}
+
+[data-theme="dark"] .footer-copyright {
+  color: var(--text-secondary);
+}
+
+[data-theme="dark"] .case-study-footer-rule {
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+[data-theme="dark"] .case-study-footer-profile-link {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+[data-theme="dark"] .case-study-footer-profile-link:hover {
+  color: rgba(255, 255, 255, 0.9);
+}
