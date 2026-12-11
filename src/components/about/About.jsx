@@ -7,25 +7,25 @@ const PROCESS_DATA = [
     id: 'research', label: 'RESEARCH',
     heading: "Watch first. Assume later.",
     text: "Observation, synthesis, questions.",
-    image: '/images/about/research.jpg', objectPosition: 'center 30%'
+    image: '/images/about/research.webp', objectPosition: 'center 30%', width: 812, height: 1197
   },
   {
     id: 'make', label: 'MAKE',
     heading: "Turn messy findings into something tangible.",
     text: "Exploration, interaction, visual systems.",
-    image: '/images/about/make.jpg', objectPosition: 'center 40%'
+    image: '/images/about/make.webp', objectPosition: 'center 40%', width: 1000, height: 750
   },
   {
     id: 'test', label: 'TEST',
     heading: "Put the idea in front of people before it gets precious.",
     text: "Testing, observation, feedback.",
-    image: '/images/about/test.jpg', objectPosition: 'center center'
+    image: '/images/about/test.webp', objectPosition: 'center center', width: 848, height: 478
   },
   {
     id: 'refine', label: 'REFINE',
     heading: "Keep what works. Break what doesn't. Repeat.",
     text: "Feedback, iteration, refinement.",
-    image: '/images/about/refine.jpg', objectPosition: 'center 30%'
+    image: '/images/about/refine.webp', objectPosition: 'center 30%', width: 1000, height: 1333
   }
 ];
 
@@ -192,6 +192,9 @@ export default function About() {
                 key={stage.id}
                 src={stage.image}
                 alt={stage.label}
+                width={stage.width}
+                height={stage.height}
+                loading="lazy"
                 className={`process-image ${i === activeProcess ? 'active' : ''}`}
                 style={
                   shouldReduceMotion 

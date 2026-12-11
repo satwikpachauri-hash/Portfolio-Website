@@ -1,5 +1,6 @@
 import React, { useRef } from 'react';
 import { motion, useInView, useReducedMotion } from 'motion/react';
+import CaseStudyProfileRow from '../../../../components/footer/CaseStudyProfileRow';
 import './YouTubeFooter.css';
 
 export default function YouTubeFooter() {
@@ -41,6 +42,7 @@ export default function YouTubeFooter() {
         <p className="yf-credit font-body">
           Designed by Satwik Pachauri &copy; 2026
         </p>
+        <CaseStudyProfileRow />
       </motion.div>
     </footer>
   );

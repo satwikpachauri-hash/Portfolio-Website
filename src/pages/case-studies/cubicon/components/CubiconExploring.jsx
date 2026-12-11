@@ -301,7 +301,7 @@ export default function CubiconExploring() {
               onClick={() => setActiveSystem('material')}
             >
               <div className="ce-toggle-logo-slot">
-                <img src={googleLogo} alt="Google" className="ce-system-logo" />
+                <img src={googleLogo} alt="Google" width={800} height={800} className="ce-system-logo" />
               </div>
               Google Material Design 3
             </button>
@@ -311,7 +311,7 @@ export default function CubiconExploring() {
               onClick={() => setActiveSystem('apple')}
             >
               <div className="ce-toggle-logo-slot ce-apple-slot">
-                <img src={appleLogo} alt="Apple" className="ce-system-logo ce-apple-logo" />
+                <img src={appleLogo} alt="Apple" width={800} height={800} className="ce-system-logo ce-apple-logo" />
               </div>
               Apple HIG (iOS)
             </button>
@@ -321,7 +321,7 @@ export default function CubiconExploring() {
               onClick={() => setActiveSystem('polaris')}
             >
               <div className="ce-toggle-logo-slot">
-                <img src={shopifyLogo} alt="Shopify" className="ce-system-logo" />
+                <img src={shopifyLogo} alt="Shopify" width={800} height={800} className="ce-system-logo" />
               </div>
               Shopify Polaris
             </button>

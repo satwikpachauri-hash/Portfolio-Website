@@ -10,7 +10,9 @@ const principles = [
     title: "Reduce\nCognitive Load",
     description: "Minimal interfaces that only show what matters right now.",
     image: "/case-studies/plex/assets/mockups/Homepage.webp",
-    imageAlt: "Plex homepage interface"
+    imageAlt: "Plex homepage interface",
+    width: 1310,
+    height: 2708
   },
   {
     id: "p02",
@@ -18,7 +20,9 @@ const principles = [
     title: "Automation\nWithout\nLosing Control",
     description: "AI handles complexity while the user remains in control.",
     image: "/case-studies/plex/assets/mockups/Automation Without Losing Control.webp",
-    imageAlt: "Plex automation interface"
+    imageAlt: "Plex automation interface",
+    width: 1310,
+    height: 2708
   },
   {
     id: "p03",
@@ -26,7 +30,9 @@ const principles = [
     title: "Support\nInstead of\nPressure",
     description: "Guidance instead of guilt.",
     image: "/case-studies/plex/assets/mockups/Analytics Page 1.webp",
-    imageAlt: "Plex analytics interface"
+    imageAlt: "Plex analytics interface",
+    width: 1310,
+    height: 2708
   },
   {
     id: "p04",
@@ -34,7 +40,9 @@ const principles = [
     title: "Realistic\nPlanning",
     description: "Schedules adapt to real life.",
     image: "/case-studies/plex/assets/mockups/Schedule Page.webp",
-    imageAlt: "Plex schedule interface"
+    imageAlt: "Plex schedule interface",
+    width: 1310,
+    height: 2708
   },
   {
     id: "p05",
@@ -42,7 +50,9 @@ const principles = [
     title: "Local\nProcessing",
     description: "Your information stays on your device.",
     image: "/case-studies/plex/assets/mockups/Privacy Page.webp",
-    imageAlt: "Plex privacy interface"
+    imageAlt: "Plex privacy interface",
+    width: 1920,
+    height: 3969
   },
   {
     id: "p06",
@@ -50,7 +60,9 @@ const principles = [
     title: "Intelligent\nPlanning",
     description: "Plex turns your tasks, goals, and time into a plan that works around your day.",
     image: "/case-studies/plex/assets/mockups/Local Intelligence.webp",
-    imageAlt: "Plex local intelligence interface"
+    imageAlt: "Plex local intelligence interface",
+    width: 1310,
+    height: 2708
   }
 ];
 
@@ -121,6 +133,8 @@ function DesktopVisionStage() {
                     key={p.id}
                     src={p.image}
                     alt={p.imageAlt}
+                    width={p.width}
+                    height={p.height}
                     className="vision-screen-image"
                     initial={false}
                     animate={{
@@ -181,6 +195,8 @@ function TabletVisionStage() {
                 key={p.id}
                 src={p.image}
                 alt={p.imageAlt}
+                width={p.width}
+                height={p.height}
                 className="vision-screen-image"
                 initial={false}
                 animate={{ opacity: i === activeIndex ? 1 : 0 }}
@@ -237,7 +253,7 @@ function PhoneVisionStage() {
             transition={{ duration: 0.6, ease: "easeOut" }}
           >
             <div className="vision-phone-mockup mobile-phone">
-              <img src={p.image} alt={p.imageAlt} className="vision-screen-image static-screen" />
+              <img src={p.image} alt={p.imageAlt} width={p.width} height={p.height} className="vision-screen-image static-screen" />
             </div>
             
             <div className="vision-mobile-text-block">
@@ -266,7 +282,7 @@ function ReducedMotionVisionStage() {
         {principles.map((p) => (
           <div className="vision-phone-stage-block" key={`rm-${p.id}`}>
             <div className="vision-phone-mockup mobile-phone">
-              <img src={p.image} alt={p.imageAlt} className="vision-screen-image static-screen" />
+              <img src={p.image} alt={p.imageAlt} width={p.width} height={p.height} className="vision-screen-image static-screen" />
             </div>
             <div className="vision-mobile-text-block">
               <span className="vision-principle-number font-display">{p.number}</span>

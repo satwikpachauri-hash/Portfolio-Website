@@ -1,4 +1,5 @@
 import React, { useRef, useEffect } from 'react';
+import { Link } from 'react-router-dom';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { motion, useScroll, useTransform } from 'motion/react';
 import PlexProblemSection from './plex-components/PlexProblemSection';
@@ -50,6 +51,8 @@ export default function Plex() {
           <motion.img 
             src="/case-studies/plex/assets/hero/Hero Page.webp" 
             alt="Plex application environment"
+            width={1920}
+            height={1155}
             className="plex-cinematic-bg"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
@@ -75,6 +78,10 @@ export default function Plex() {
             >
               Plex
             </motion.h1>
+
+            <p className="font-body" style={{ fontSize: '0.875rem', opacity: 0.78, margin: '4px 0 12px' }}>
+              Case study by <Link to="/about" style={{ textDecoration: 'underline', textUnderlineOffset: '3px' }}>Satwik Pachauri</Link>
+            </p>
             
             <motion.h2 
               className="plex-glass-tagline font-body"

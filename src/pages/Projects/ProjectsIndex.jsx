@@ -12,6 +12,8 @@ const PROJECTS = [
     territory: 'Product Design · Interaction · AI',
     meta: '2026 · Ongoing',
     image: '/assets/projects/plex-hero.webp',
+    width: 1920,
+    height: 1155,
     imageAlt: 'Plex project preview',
     to: '/projects/plex',
     external: false,
@@ -24,6 +26,8 @@ const PROJECTS = [
       territory: 'Interaction Design · Design Systems · Usability',
       meta: '2026',
       image: '/assets/projects/cubicon-hero.webp',
+      width: 1920,
+      height: 1222,
       imageAlt: 'Cubicon project preview',
       to: '/projects/cubicon',
       external: false,
@@ -36,6 +40,8 @@ const PROJECTS = [
     territory: 'UX Research · Interface Redesign',
     meta: '2025',
     image: '/assets/projects/youtube-hero.webp',
+    width: 1920,
+    height: 2061,
     imageAlt: 'YouTube redesign project preview',
     to: '/projects/youtube-watchlater',
     external: false,
@@ -112,6 +118,8 @@ function PreviewImages({ activeId }) {
           key={p.id}
           src={p.image}
           alt={p.imageAlt}
+          width={p.width}
+          height={p.height}
           className={`pj-preview-img ${activeId === p.id ? 'visible' : ''}`}
           // Preload by rendering all three; only one is visible
         />
@@ -132,7 +140,7 @@ function PhoneEntry({ project }) {
       </div>
       <p className="pj-phone-territory">{project.territory}</p>
       <div className="pj-phone-img-frame">
-        <img src={project.image} alt={project.imageAlt} />
+        <img src={project.image} alt={project.imageAlt} width={project.width} height={project.height} />
       </div>
       <div className="pj-phone-meta-row">
         {project.meta ? (

@@ -45,7 +45,7 @@ export default function YouTubeSolutions() {
             <div className="yt-phone">
               <picture>
                 <source srcSet="/case-studies/youtube-watchlater/Mockup 1 homepage.webp" type="image/webp" />
-                <img src="/case-studies/youtube-watchlater/Mockup 1 homepage.webp" alt="YouTube Homepage One-Tap Save" loading="lazy" />
+                <img src="/case-studies/youtube-watchlater/Mockup 1 homepage.webp" alt="YouTube Homepage One-Tap Save" width={1920} height={3969} loading="lazy" />
               </picture>
             </div>
             <div className="yt-tag font-body">One-Tap Save</div>
@@ -66,13 +66,13 @@ export default function YouTubeSolutions() {
               <div className="yt-phone multi">
                 <picture>
                   <source srcSet="/case-studies/youtube-watchlater/Mockup 2.webp" type="image/webp" />
-                  <img src="/case-studies/youtube-watchlater/Mockup 2.webp" alt="Smart Organization Playlist 1" loading="lazy" />
+                  <img src="/case-studies/youtube-watchlater/Mockup 2.webp" alt="Smart Organization Playlist 1" width={1920} height={3969} loading="lazy" />
                 </picture>
               </div>
               <div className="yt-phone multi">
                 <picture>
                   <source srcSet="/case-studies/youtube-watchlater/Mockup 3.webp" type="image/webp" />
-                  <img src="/case-studies/youtube-watchlater/Mockup 3.webp" alt="Smart Organization Playlist 2" loading="lazy" />
+                  <img src="/case-studies/youtube-watchlater/Mockup 3.webp" alt="Smart Organization Playlist 2" width={1920} height={3969} loading="lazy" />
                 </picture>
               </div>
             </div>
@@ -93,7 +93,7 @@ export default function YouTubeSolutions() {
             <div className="yt-phone">
               <picture>
                 <source srcSet="/case-studies/youtube-watchlater/Mockup 4.webp" type="image/webp" />
-                <img src="/case-studies/youtube-watchlater/Mockup 4.webp" alt="Search Integration Nudge" loading="lazy" />
+                <img src="/case-studies/youtube-watchlater/Mockup 4.webp" alt="Search Integration Nudge" width={1920} height={3969} loading="lazy" />
               </picture>
             </div>
             <div className="yt-tag font-body">Search Nudge</div>

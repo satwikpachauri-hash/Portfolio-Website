@@ -39,6 +39,8 @@ function ComparisonBlock({ title, phase1, phase2, delay = 0 }) {
             <img
               src={phase1.image}
               alt={phase1.alt}
+              width={phase1.image.includes('search') ? 320 : 315}
+              height={647}
               className="ca-mockup-img"
               loading="lazy"
             />
@@ -65,6 +67,8 @@ function ComparisonBlock({ title, phase1, phase2, delay = 0 }) {
             <img
               src={phase2.image}
               alt={phase2.alt}
+              width={647}
+              height={1338}
               className="ca-mockup-img"
               loading="lazy"
             />
@@ -232,6 +236,8 @@ export default function CubiconApplying() {
                 <img
                   src={iter2Cart}
                   alt="Phase 2 Checkout Flow: End-to-End Checkout"
+                  width={647}
+                  height={1338}
                   className="ca-mockup-img"
                   loading="lazy"
                 />

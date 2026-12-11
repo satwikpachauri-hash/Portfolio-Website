@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { motion, useReducedMotion } from 'motion/react';
 import './YouTubeHero.css';
 
@@ -59,6 +60,10 @@ export default function YouTubeHero() {
               YouTube<br className="yt-hero-title-br" />Watchlater
             </h1>
 
+            <p className="font-body" style={{ fontSize: '0.875rem', opacity: 0.78, margin: '4px 0 12px' }}>
+              Case study by <Link to="/about" style={{ textDecoration: 'underline', textUnderlineOffset: '3px' }}>Satwik Pachauri</Link>
+            </p>
+
             <p className="yt-hero-lead font-body">
               Bridging the gap between intent and consumption by transforming a passive archive into an active discovery hub.
             </p>
@@ -91,6 +96,8 @@ export default function YouTubeHero() {
                 <img
                   src="/case-studies/youtube-watchlater/Hero Section.webp"
                   alt="YouTube Watch Later Redesign Interface Showcase"
+                  width={1920}
+                  height={2061}
                   className="yt-hero-image"
                   fetchPriority="high"
                   loading="eager"

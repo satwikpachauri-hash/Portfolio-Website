@@ -10,6 +10,8 @@ const PROJECTS_MAP = {
     title: 'Plex',
     description: 'AI-powered personal planning.',
     image: '/case-studies/plex/assets/hero/Hero Page.webp',
+    width: 1920,
+    height: 1155,
     route: '/projects/plex',
     accent: '#7C7BFF',
     objectPosition: 'center 20%',
@@ -19,6 +21,8 @@ const PROJECTS_MAP = {
     title: 'Cubicon',
     description: 'Material Design 3 for cube shopping.',
     image: '/case-studies/cubicon/assets/hero/Hero Section.webp',
+    width: 1920,
+    height: 1222,
     route: '/projects/cubicon',
     accent: '#a78bfa',
     objectPosition: 'center center',
@@ -28,6 +32,8 @@ const PROJECTS_MAP = {
     title: 'YouTube Watch Later',
     description: 'Making saved videos easier to rediscover.',
     image: '/case-studies/youtube-watchlater/Hero Section.webp',
+    width: 1920,
+    height: 2061,
     route: '/projects/youtube-watchlater',
     accent: '#ff0000',
     objectPosition: 'center top',
@@ -110,6 +116,8 @@ export default function RelatedProjects({ currentProject }) {
                   <img
                     src={project.image}
                     alt={`${project.title} preview`}
+                    width={project.width}
+                    height={project.height}
                     className="related-card-img"
                     loading="lazy"
                     style={{ objectPosition: project.objectPosition }}

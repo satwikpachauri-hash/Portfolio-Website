@@ -21,6 +21,8 @@ function MockupCard({ src, alt, priority = false }) {
       <img
         src={src}
         alt={alt}
+        width={1368}
+        height={2828}
         loading={priority ? 'eager' : 'lazy'}
         decoding="async"
         className="cfi-mockup-img"

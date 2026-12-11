@@ -17,6 +17,8 @@ const PROJECTS_DATA = [
       { value: '4.9h', label: 'RECOVERED TIME' },
     ],
     heroImage: '/case-studies/plex/assets/hero/Hero Page.webp',
+    width: 1920,
+    height: 1155,
     accent: '#7C7BFF', // Authentic Plex Indigo
     objectPosition: 'center 20%',
     href: '/projects/plex'
@@ -33,6 +35,8 @@ const PROJECTS_DATA = [
       { value: '3', label: 'ITERATIONS' },
     ],
     heroImage: '/case-studies/cubicon/assets/hero/Hero Section.webp',
+    width: 1920,
+    height: 1222,
     accent: '#a78bfa', // Authentic Cubicon Violet
     objectPosition: 'center center',
     href: '/projects/cubicon'
@@ -49,6 +53,8 @@ const PROJECTS_DATA = [
       { value: '+15%', label: 'ESTIMATED WATCH TIME' },
     ],
     heroImage: '/case-studies/youtube-watchlater/Hero Section.webp',
+    width: 1920,
+    height: 2061,
     accent: '#ff0000', // Authentic YouTube Red
     objectPosition: 'center top',
     href: '/projects/youtube-watchlater'
@@ -139,9 +145,11 @@ const ProjectCard = React.memo(({ project, index }) => {
         <img 
           src={project.heroImage} 
           alt={`${project.title} product hero`} 
+          width={project.width}
+          height={project.height}
           className="pc-image" 
-          loading={index === 0 ? "eager" : "lazy"}
-          fetchPriority={index === 0 ? "high" : "auto"}
+          loading="lazy"
+          fetchPriority="auto"
           style={{ objectPosition: project.objectPosition }}
         />
         <div 

@@ -86,6 +86,8 @@ function SemanticItem({ example, delay = 0 }) {
           <img
             src={example.image}
             alt={example.alt}
+            width={647}
+            height={1338}
             className="csm-mockup-img"
             loading="lazy"
           />

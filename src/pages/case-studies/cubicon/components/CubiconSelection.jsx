@@ -39,7 +39,7 @@ export default function CubiconSelection() {
           <div className="cs-systems-bar font-body">
             <div className="cs-system-pill cs-system-selected">
               <div className="cs-system-logo-wrap">
-                <img src={googleLogo} alt="Google Material Design 3" className="cs-system-logo" />
+                <img src={googleLogo} alt="Google Material Design 3" width={800} height={800} className="cs-system-logo" />
               </div>
               <span className="cs-system-name">Material Design 3</span>
               <span className="cs-selected-tag">Selected</span>
@@ -47,14 +47,14 @@ export default function CubiconSelection() {
 
             <div className="cs-system-pill cs-system-muted">
               <div className="cs-system-logo-wrap cs-apple-logo-wrap">
-                <img src={appleLogo} alt="Apple Human Interface Guidelines" className="cs-system-logo" />
+                <img src={appleLogo} alt="Apple Human Interface Guidelines" width={800} height={800} className="cs-system-logo" />
               </div>
               <span className="cs-system-name">Apple HIG</span>
             </div>
 
             <div className="cs-system-pill cs-system-muted">
               <div className="cs-system-logo-wrap">
-                <img src={shopifyLogo} alt="Shopify Polaris" className="cs-system-logo" />
+                <img src={shopifyLogo} alt="Shopify Polaris" width={800} height={800} className="cs-system-logo" />
               </div>
               <span className="cs-system-name">Shopify Polaris</span>
             </div>

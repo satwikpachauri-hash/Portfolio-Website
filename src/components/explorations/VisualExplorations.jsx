@@ -5,23 +5,23 @@ import { ChevronLeft, ChevronRight, Expand } from 'lucide-react';
 import './VisualExplorations.css';
 
 const photoData = [
-  { id: 1, title: 'Warm Horizon', observation: 'Long lines, warm light, and architecture fading into the evening haze.', src: '/assets/photography/2.jpeg', alt: 'Rashtrapati Bhavan' },
-  { id: 2, title: 'Pattern in the Wild', observation: 'Texture, pattern, and soft focus turn a small subject into a larger scene.', src: '/assets/photography/WhatsApp Image 2026-09-23 at 7.27.20 PM (3).jpeg', alt: 'Butterfly with white flowers' },
-  { id: 3, title: 'After Rain', observation: 'Small droplets follow the curve of the leaf like temporary glass.', src: '/assets/photography/WhatsApp Image 2026-09-23 at 7.27.26 PM.jpeg', alt: 'Green leaf with droplets' },
-  { id: 4, title: 'Blue in Sunlight', observation: 'Hard sunlight cuts across a weathered surface and reveals its texture.', src: '/assets/photography/WhatsApp Image 2026-09-23 at 7.27.30 PM.jpeg', alt: 'Blue door' },
-  { id: 5, title: 'Framed in Green', observation: 'Foliage creates a natural frame around a quiet subject against the city.', src: '/assets/photography/WhatsApp Image 2026-09-23 at 7.26.48 PM.jpeg', alt: 'Peacock' },
-  { id: 6, title: 'Against the Sky', observation: 'An open background isolates the butterfly and gives the frame a quiet sense of space.', src: '/assets/photography/WhatsApp Image 2026-09-23 at 7.27.21 PM.jpeg', alt: 'Second butterfly' },
-  { id: 7, title: 'Quiet Structure', observation: 'A delicate web catches light while the world behind it falls softly away.', src: '/assets/photography/WhatsApp Image 2026-09-23 at 7.27.22 PM (1).jpeg', alt: 'Spider web' },
-  { id: 8, title: 'Held in Water', observation: 'Tiny reflections gather along an ordinary branch and change how it reads.', src: '/assets/photography/WhatsApp Image 2026-09-23 at 7.27.20 PM.jpeg', alt: 'Yellow branch with droplets' },
-  { id: 9, title: 'Suspended', observation: 'A sequence of droplets turns a distant landscape into a chain of reflections.', src: '/assets/photography/WhatsApp Image 2026-09-23 at 7.27.27 PM.jpeg', alt: 'Hanging droplets' },
-  { id: 10, title: 'In Conversation', observation: 'Two opposing forms create a quiet visual relationship across the frame.', src: '/assets/photography/WhatsApp Image 2026-09-23 at 7.27.18 PM (2).jpeg', alt: 'Sculptures' },
-  { id: 11, title: 'The Ship', observation: 'A wider frame establishes the miniature ship as a world of its own.', src: '/assets/photography/WhatsApp Image 2026-09-23 at 7.26.51 PM (1).jpeg', alt: 'Ship frame 01' },
-  { id: 12, title: 'Deck', observation: 'Closer framing brings the timber, ropes, and structure into focus.', src: '/assets/photography/WhatsApp Image 2026-09-23 at 7.26.51 PM (2).jpeg', alt: 'Ship frame 02' },
-  { id: 13, title: 'Detail', observation: 'Shallow focus isolates the deck mechanisms and softens everything around them.', src: '/assets/photography/WhatsApp Image 2026-09-23 at 7.26.51 PM (3).jpeg', alt: 'Ship frame 03' },
-  { id: 14, title: 'Rigging', observation: 'Ropes, masts, and lines create a dense pattern of texture and depth.', src: '/assets/photography/WhatsApp Image 2026-09-23 at 7.26.52 PM (1).jpeg', alt: 'Ship frame 04' },
-  { id: 15, title: 'Pulley', observation: 'Repeated wooden forms turn functional details into a visual rhythm.', src: '/assets/photography/WhatsApp Image 2026-09-23 at 7.26.52 PM (2).jpeg', alt: 'Ship frame 05' },
-  { id: 16, title: 'Through Glass', observation: 'Reflection and transparency turn the miniature ship into a layered scene.', src: '/assets/photography/WhatsApp Image 2026-09-23 at 7.26.52 PM.jpeg', alt: 'Ship reflection' },
-  { id: 17, title: 'Reflected Landscape', observation: 'A single hanging droplet acts as a natural lens.', src: '/assets/photography/WhatsApp Image 2026-09-23 at 7.27.26 PM (1).jpeg', alt: 'Droplet lens' }
+  { id: 1, title: 'Warm Horizon', observation: 'Long lines, warm light, and architecture fading into the evening haze.', src: '/assets/photography/2.webp', alt: 'Rashtrapati Bhavan', width: 603, height: 1280 },
+  { id: 2, title: 'Pattern in the Wild', observation: 'Texture, pattern, and soft focus turn a small subject into a larger scene.', src: '/assets/photography/WhatsApp Image 2026-09-23 at 7.27.20 PM (3).webp', alt: 'Butterfly with white flowers', width: 591, height: 1280 },
+  { id: 3, title: 'After Rain', observation: 'Small droplets follow the curve of the leaf like temporary glass.', src: '/assets/photography/WhatsApp Image 2026-09-23 at 7.27.26 PM.webp', alt: 'Green leaf with droplets', width: 960, height: 1280 },
+  { id: 4, title: 'Blue in Sunlight', observation: 'Hard sunlight cuts across a weathered surface and reveals its texture.', src: '/assets/photography/WhatsApp Image 2026-09-23 at 7.27.30 PM.webp', alt: 'Blue door', width: 960, height: 1280 },
+  { id: 5, title: 'Framed in Green', observation: 'Foliage creates a natural frame around a quiet subject against the city.', src: '/assets/photography/WhatsApp Image 2026-09-23 at 7.26.48 PM.webp', alt: 'Peacock', width: 591, height: 1280 },
+  { id: 6, title: 'Against the Sky', observation: 'An open background isolates the butterfly and gives the frame a quiet sense of space.', src: '/assets/photography/WhatsApp Image 2026-09-23 at 7.27.21 PM.webp', alt: 'Second butterfly', width: 960, height: 1280 },
+  { id: 7, title: 'Quiet Structure', observation: 'A delicate web catches light while the world behind it falls softly away.', src: '/assets/photography/WhatsApp Image 2026-09-23 at 7.27.22 PM (1).webp', alt: 'Spider web', width: 1200, height: 900 },
+  { id: 8, title: 'Held in Water', observation: 'Tiny reflections gather along an ordinary branch and change how it reads.', src: '/assets/photography/WhatsApp Image 2026-09-23 at 7.27.20 PM.webp', alt: 'Yellow branch with droplets', width: 960, height: 1280 },
+  { id: 9, title: 'Suspended', observation: 'A sequence of droplets turns a distant landscape into a chain of reflections.', src: '/assets/photography/WhatsApp Image 2026-09-23 at 7.27.27 PM.webp', alt: 'Hanging droplets', width: 720, height: 1280 },
+  { id: 10, title: 'In Conversation', observation: 'Two opposing forms create a quiet visual relationship across the frame.', src: '/assets/photography/WhatsApp Image 2026-09-23 at 7.27.18 PM (2).webp', alt: 'Sculptures', width: 1200, height: 791 },
+  { id: 11, title: 'The Ship', observation: 'A wider frame establishes the miniature ship as a world of its own.', src: '/assets/photography/WhatsApp Image 2026-09-23 at 7.26.51 PM (1).webp', alt: 'Ship frame 01', width: 1200, height: 554 },
+  { id: 12, title: 'Deck', observation: 'Closer framing brings the timber, ropes, and structure into focus.', src: '/assets/photography/WhatsApp Image 2026-09-23 at 7.26.51 PM (2).webp', alt: 'Ship frame 02', width: 1200, height: 554 },
+  { id: 13, title: 'Detail', observation: 'Shallow focus isolates the deck mechanisms and softens everything around them.', src: '/assets/photography/WhatsApp Image 2026-09-23 at 7.26.51 PM (3).webp', alt: 'Ship frame 03', width: 1200, height: 554 },
+  { id: 14, title: 'Rigging', observation: 'Ropes, masts, and lines create a dense pattern of texture and depth.', src: '/assets/photography/WhatsApp Image 2026-09-23 at 7.26.52 PM (1).webp', alt: 'Ship frame 04', width: 1200, height: 554 },
+  { id: 15, title: 'Pulley', observation: 'Repeated wooden forms turn functional details into a visual rhythm.', src: '/assets/photography/WhatsApp Image 2026-09-23 at 7.26.52 PM (2).webp', alt: 'Ship frame 05', width: 1200, height: 554 },
+  { id: 16, title: 'Through Glass', observation: 'Reflection and transparency turn the miniature ship into a layered scene.', src: '/assets/photography/WhatsApp Image 2026-09-23 at 7.26.52 PM.webp', alt: 'Ship reflection', width: 1200, height: 554 },
+  { id: 17, title: 'Reflected Landscape', observation: 'A single hanging droplet acts as a natural lens.', src: '/assets/photography/WhatsApp Image 2026-09-23 at 7.27.26 PM (1).webp', alt: 'Droplet lens', width: 960, height: 1280 }
 ];
 
 const graphicWorks = [
@@ -30,7 +30,9 @@ const graphicWorks = [
     image: '/assets/graphic-design/EIPF Poster.webp',
     title: 'Ethos Share',
     observation: 'Poster submission · Emirates International Poster Festival',
-    alt: 'Ethos Share - Emirates International Poster Festival'
+    alt: 'Ethos Share - Emirates International Poster Festival',
+    width: 1920,
+    height: 2743
   }
 ];
 
@@ -789,7 +791,7 @@ export default function VisualExplorations() {
               <div className="card-pin"></div>
               <div className={`contact-card sway-${index % 3}`}>
                 <div className="contact-card-frame">
-                  <img src={item.src} alt={item.alt} loading="lazy" draggable={false} />
+                  <img src={item.src} alt={item.alt} width={item.width} height={item.height} loading="lazy" draggable={false} />
                   <div className="card-expand-badge" aria-hidden="true">
                     <Expand size={14} strokeWidth={2.2} />
                   </div>
@@ -945,7 +947,7 @@ export default function VisualExplorations() {
               >
                 <div className="poster-gyro-tilt-layer">
                   <div className="graphic-poster-card">
-                    <img src={graphicWorks[0].image} alt={graphicWorks[0].alt} loading="lazy" />
+                    <img src={graphicWorks[0].image} alt={graphicWorks[0].alt} width={graphicWorks[0].width} height={graphicWorks[0].height} loading="lazy" />
                     <div className="card-expand-badge poster-expand-badge" aria-hidden="true">
                       <Expand size={15} strokeWidth={2.2} />
                     </div>
@@ -993,6 +995,8 @@ export default function VisualExplorations() {
                 <img 
                   src={activePhoto.src} 
                   alt={activePhoto.alt} 
+                  width={activePhoto.width}
+                  height={activePhoto.height}
                   className="viewer-image"
                   onClick={(e) => e.stopPropagation()} 
                 />
@@ -1060,6 +1064,8 @@ export default function VisualExplorations() {
                 <img 
                   src={graphicWorks[0].image} 
                   alt={graphicWorks[0].alt} 
+                  width={graphicWorks[0].width}
+                  height={graphicWorks[0].height}
                   className="viewer-image" 
                   onClick={(e) => e.stopPropagation()}
                 />

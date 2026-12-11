@@ -134,6 +134,8 @@ export default function CubiconFriction() {
                   key={currentScreenData.id}
                   src={currentScreenData.image}
                   alt={currentScreenData.alt}
+                  width={647}
+                  height={1338}
                   className="cuf-mockup-img"
                   initial={shouldReduceMotion ? { opacity: 1 } : { opacity: 0 }}
                   animate={{ opacity: 1 }}

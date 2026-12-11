@@ -1,5 +1,6 @@
 import React, { useRef } from 'react';
 import { motion, useInView, useReducedMotion } from 'motion/react';
+import CaseStudyProfileRow from '../../../components/footer/CaseStudyProfileRow';
 import './PlexFooter.css';
 
 export default function PlexFooter() {
@@ -38,6 +39,7 @@ export default function PlexFooter() {
         <p className="pf-credit font-body">
           Designed by Satwik Pachauri &copy; 2026
         </p>
+        <CaseStudyProfileRow />
       </motion.div>
     </footer>
   );

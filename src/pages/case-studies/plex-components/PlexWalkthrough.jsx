@@ -41,6 +41,7 @@ const TASK_CARDS = [
 
 /* ─── Responsive helper ────────────────────────────────────── */
 function getBreakpoint() {
+  if (typeof window === 'undefined') return 'desktop';
   const w = window.innerWidth;
   if (w >= 1280) return 'desktop';
   if (w >= 1024) return 'laptop';
@@ -258,6 +259,8 @@ function BrainDumpDesktop() {
               <img
                 src={ASSETS.homepage}
                 alt="Plex Homepage"
+                width={1310}
+                height={2708}
                 className="wt-bd-dash-img"
                 draggable={false}
               />
@@ -589,6 +592,8 @@ function BrainDumpMobile() {
           <img
             src={ASSETS.homepage}
             alt="Plex Homepage, the result of Brain Dump"
+            width={1310}
+            height={2708}
             className="wt-mob-img"
             draggable={false}
             loading="eager"
@@ -637,6 +642,8 @@ function SimpleFeature({ num, title, desc, imgs = [], imgAlts = [] }) {
             key={i}
             src={src}
             alt={imgAlts[i] || title}
+            width={1310}
+            height={2708}
             className="wt-feature-img"
             draggable={false}
             ref={el => (refs.current[i + 1] = el)}
@@ -711,6 +718,8 @@ function PrivacyDesktop() {
           <img
             src={ASSETS.privacy}
             alt="Plex Privacy Screen"
+            width={1920}
+            height={3969}
             className="wt-privacy-img"
             ref={imgRef}
             draggable={false}
@@ -761,6 +770,8 @@ function PrivacyMobile() {
       <img
         src={ASSETS.privacy}
         alt="Privacy screen"
+        width={1920}
+        height={3969}
         className="wt-mob-img"
         draggable={false}
         ref={el => (refs.current[3] = el)}

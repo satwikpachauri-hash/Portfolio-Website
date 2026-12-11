@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import { PAGE_META, SITE_URL } from '../lib/pageMeta';
+import { buildStructuredData } from '../lib/structuredData';
 
 function upsertMeta(selector: string, attrName: 'name' | 'property', attrValue: string, content: string) {
   let el = document.head.querySelector<HTMLMetaElement>(selector);
@@ -20,6 +21,16 @@ function upsertCanonical(href: string) {
     document.head.appendChild(link);
   }
   link.setAttribute('href', href);
+}
+
+function upsertJsonLd(data: unknown) {
+  let script = document.head.querySelector<HTMLScriptElement>('script[type="application/ld+json"]');
+  if (!script) {
+    script = document.createElement('script');
+    script.setAttribute('type', 'application/ld+json');
+    document.head.appendChild(script);
+  }
+  script.textContent = JSON.stringify(data);
 }
 
 export function usePageMeta() {
@@ -44,5 +55,6 @@ export function usePageMeta() {
     upsertMeta('meta[property="og:title"]', 'property', 'og:title', meta.title);
     upsertMeta('meta[property="og:description"]', 'property', 'og:description', meta.description);
     upsertMeta('meta[property="og:url"]', 'property', 'og:url', absoluteUrl);
+    upsertJsonLd(buildStructuredData(normalizedPath));
   }, [pathname]);
 }

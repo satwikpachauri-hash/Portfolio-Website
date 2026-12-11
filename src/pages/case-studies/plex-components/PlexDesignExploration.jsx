@@ -250,7 +250,7 @@ export default function PlexDesignExploration() {
                 transition={{ duration: 0.6, ease: "easeOut" }}
               >
                 <div className="comparison-label">INITIAL DESIGN</div>
-                <img src={comp.initialImage} alt={comp.initialAlt} className="comparison-img" loading="lazy" />
+                <img src={comp.initialImage} alt={comp.initialAlt} width={1310} height={2708} className="comparison-img" loading="lazy" />
               </motion.div>
 
               <motion.div 
@@ -261,7 +261,7 @@ export default function PlexDesignExploration() {
                 transition={{ duration: 0.6, delay: 0.15, ease: "easeOut" }}
               >
                 <div className="comparison-label">FINAL DESIGN</div>
-                <img src={comp.finalImage} alt={comp.finalAlt} className="comparison-img" loading="lazy" />
+                <img src={comp.finalImage} alt={comp.finalAlt} width={1310} height={2708} className="comparison-img" loading="lazy" />
               </motion.div>
             </div>
 

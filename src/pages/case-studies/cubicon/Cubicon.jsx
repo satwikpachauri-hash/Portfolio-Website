@@ -1,4 +1,5 @@
 import React, { useRef } from 'react';
+import { Link } from 'react-router-dom';
 import { motion, useScroll, useTransform } from 'motion/react';
 import CubiconBrief from './components/CubiconBrief';
 import CubiconUnderstanding from './components/CubiconUnderstanding';
@@ -38,6 +39,8 @@ export default function Cubicon() {
           <motion.img 
             src="/case-studies/cubicon/assets/hero/Hero Section.webp" 
             alt="Cubicon application environment"
+            width={1920}
+            height={1222}
             className="cubicon-cinematic-bg"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
@@ -56,7 +59,7 @@ export default function Cubicon() {
             transition={{ duration: 1, delay: 0.3, ease: [0.16, 1, 0.3, 1] }}
           >
             <div className="cubicon-logo-tile">
-              <img src="/case-studies/cubicon/assets/logo/cubicon-logo.png" alt="Cubicon Logo" className="cubicon-logo-img" />
+              <img src="/case-studies/cubicon/assets/logo/cubicon-logo.png" alt="Cubicon Logo" width={377} height={252} className="cubicon-logo-img" />
             </div>
 
             <motion.h1 
@@ -67,6 +70,10 @@ export default function Cubicon() {
             >
               Cubicon
             </motion.h1>
+
+            <p className="font-body" style={{ fontSize: '0.875rem', opacity: 0.78, margin: '4px 0 12px' }}>
+              Case study by <Link to="/about" style={{ textDecoration: 'underline', textUnderlineOffset: '3px' }}>Satwik Pachauri</Link>
+            </p>
             
             <motion.p 
               className="cubicon-glass-tagline font-body"

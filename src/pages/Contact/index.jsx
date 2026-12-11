@@ -43,7 +43,7 @@ export default function Contact() {
   const [isFlipped, setIsFlipped] = useState(false);
   const [copied, setCopied] = useState(false);
   const prefersReduced = useRef(
-    window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches
   );
 
   // Refs for entrance animation
@@ -56,7 +56,7 @@ export default function Contact() {
   // Pointer tilt — only for fine pointer, non-touch
   const tiltRef = useRef(null);
   const canTilt = useRef(
-    window.matchMedia('(hover: hover) and (pointer: fine)').matches
+    typeof window !== 'undefined' && window.matchMedia('(hover: hover) and (pointer: fine)').matches
   );
   const tiltFrame = useRef(null);
 
@@ -194,6 +194,8 @@ export default function Contact() {
                     <img
                       src="/images/about/satwik-portrait.webp"
                       alt="Portrait of Satwik Pachauri"
+                      width={1920}
+                      height={2805}
                       className="cp-portrait"
                     />
                     <div className="cp-front-identity">

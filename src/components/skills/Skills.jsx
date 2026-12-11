@@ -51,28 +51,28 @@ const DESIGN_SKILLS = [
 const getLogo = (name) => {
   switch(name) {
     case 'Figma':
-      return <img src={figmaLogo} alt="Figma logo" className="software-logo-img" />;
+      return <img src={figmaLogo} alt="Figma logo" width={800} height={800} className="software-logo-img" />;
     case 'Adobe Photoshop':
-      return <img src={photoshopLogo} alt="Adobe Photoshop logo" className="software-logo-img" />;
+      return <img src={photoshopLogo} alt="Adobe Photoshop logo" width={800} height={800} className="software-logo-img" />;
     case 'Adobe Illustrator':
-      return <img src={illustratorLogo} alt="Adobe Illustrator logo" className="software-logo-img" />;
+      return <img src={illustratorLogo} alt="Adobe Illustrator logo" width={800} height={800} className="software-logo-img" />;
     case 'Framer':
       return (
         <>
-          <img src={framerBlackLogo} alt="Framer logo" className="software-logo-img framer-logo-light" />
-          <img src={framerBlueLogo} alt="Framer logo" className="software-logo-img framer-logo-dark" />
+          <img src={framerBlackLogo} alt="Framer logo" width={800} height={800} className="software-logo-img framer-logo-light" />
+          <img src={framerBlueLogo} alt="Framer logo" width={64} height={64} className="software-logo-img framer-logo-dark" />
         </>
       );
     case 'Google Antigravity':
     case 'Antigravity':
-      return <img src={antigravityLogo} alt="Google Antigravity logo" className="software-logo-img antigravity-logo-img" />;
+      return <img src={antigravityLogo} alt="Google Antigravity logo" width={1556} height={175} className="software-logo-img antigravity-logo-img" />;
     case 'Visual Studio Code':
     case 'VS Code':
-      return <img src={vscodeLogo} alt="Visual Studio Code logo" className="software-logo-img" />;
+      return <img src={vscodeLogo} alt="Visual Studio Code logo" width={128} height={128} className="software-logo-img" />;
     case 'Figma Make':
-      return <img src={figmaMakeLogo} alt="Figma Make logo" className="software-logo-img" />;
+      return <img src={figmaMakeLogo} alt="Figma Make logo" width={24} height={24} className="software-logo-img" />;
     case 'Claude AI':
-      return <img src={claudeLogo} alt="Claude AI logo" className="software-logo-img" />;
+      return <img src={claudeLogo} alt="Claude AI logo" width={512} height={510} className="software-logo-img" />;
     default:
       return null;
   }

@@ -44,6 +44,8 @@ export default function AboutSceneOne() {
             <img 
               src="/images/about/satwik-portrait.webp" 
               alt="Portrait of Satwik Pachauri" 
+              width={1920}
+              height={2805}
               className="as1-portrait-img"
             />
           </div>

@@ -1,6 +1,7 @@
 import React, { useRef } from 'react';
 import { motion, useInView, useReducedMotion } from 'motion/react';
 import cubiconLogo from '../../../../assets/cubicon/logo/cubicon-logo.png';
+import CaseStudyProfileRow from '../../../../components/footer/CaseStudyProfileRow';
 import './CubiconFooter.css';
 
 export default function CubiconFooter() {
@@ -27,6 +28,8 @@ export default function CubiconFooter() {
           <img
             src={cubiconLogo}
             alt="Cubicon Logo"
+            width={377}
+            height={252}
             className="cf-logo-img"
             loading="lazy"
             decoding="async"
@@ -45,6 +48,7 @@ export default function CubiconFooter() {
         <p className="cf-credit font-body">
           Designed by Satwik Pachauri &copy; 2026
         </p>
+        <CaseStudyProfileRow />
       </motion.div>
     </footer>
   );
